@@ -1,4 +1,4 @@
-﻿// Copyright 2026 Student
+// Copyright 2026 Student
 
 #include "List.h"
 
@@ -158,4 +158,3 @@ template class List<int>;
 template class List<double>;
 template class List<char>;
 template class List<float>;
-template class List<std::string>;

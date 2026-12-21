@@ -1,4 +1,4 @@
-﻿// Copyright 2026 Student
+// Copyright 2026 Student
 
 #include <string>
 #include "../lib_dlist/DList.h"

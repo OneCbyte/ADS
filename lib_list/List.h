@@ -1,4 +1,4 @@
-﻿// Copyright 2026 Student
+// Copyright 2026 Student
 
 #ifndef LIB_LIST_LIST_H_
 #define LIB_LIST_LIST_H_
