@@ -1,7 +1,7 @@
 // Copyright 2026 Student
 
-#ifndef LIB_STACK_STACK_H_
-#define LIB_STACK_STACK_H_
+#ifndef LIB_STACK_ARR_STACK_H_
+#define LIB_STACK_ARR_STACK_H_
 
 #include <cstddef>
 #include <stdexcept>
@@ -73,4 +73,4 @@ class StaticStack {
   void clear() { count = 0; }
 };
 
-#endif  // LIB_STACK_STACK_H_
+#endif  // LIB_STACK_ARR_STACK_H_

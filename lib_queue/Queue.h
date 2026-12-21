@@ -27,4 +27,4 @@ class Queue {
   void clear() { _data.clear(); }
 };
 
-#endif  
+#endif  // LIB_QUEUE_QUEUE_H_

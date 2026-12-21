@@ -1,12 +1,10 @@
 ﻿// Copyright 2026 Student
 
 #include <gtest/gtest.h>
-
 #include <stdexcept>
-
 #include "List.h"
 
-// 1. Проверка создания пустого списка
+
 TEST(ListTest, DefaultConstructorCreatesEmptyList) {
   List<int> list;
   EXPECT_TRUE(list.empty());
