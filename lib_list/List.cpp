@@ -159,3 +159,4 @@ template class List<int>;
 template class List<double>;
 template class List<char>;
 template class List<float>;
+template class List<std::string>;
