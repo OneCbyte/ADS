@@ -1,4 +1,4 @@
-// Copyright 2026 Student
+п»ї// Copyright 2026 Student
 
 #include <gtest/gtest.h>
 
@@ -6,14 +6,14 @@
 
 #include "List.h"
 
-// 1. Проверка создания пустого списка
+// 1. РџСЂРѕРІРµСЂРєР° СЃРѕР·РґР°РЅРёСЏ РїСѓСЃС‚РѕРіРѕ СЃРїРёСЃРєР°
 TEST(ListTest, DefaultConstructorCreatesEmptyList) {
   List<int> list;
   EXPECT_TRUE(list.empty());
   EXPECT_EQ(list.size(), 0);
 }
 
-// 2. Проверка вставки в конец и в начало (проверяем _head и _tail)
+// 2. РџСЂРѕРІРµСЂРєР° РІСЃС‚Р°РІРєРё РІ РєРѕРЅРµС† Рё РІ РЅР°С‡Р°Р»Рѕ (РїСЂРѕРІРµСЂСЏРµРј _head Рё _tail)
 TEST(ListTest, PushBackAndPushFront) {
   List<int> list;
   list.push_back(10);
@@ -28,7 +28,7 @@ TEST(ListTest, PushBackAndPushFront) {
   EXPECT_EQ(list.back(), 20);
 }
 
-// 3. Проверка удаления с начала и с конца
+// 3. РџСЂРѕРІРµСЂРєР° СѓРґР°Р»РµРЅРёСЏ СЃ РЅР°С‡Р°Р»Р° Рё СЃ РєРѕРЅС†Р°
 TEST(ListTest, PopFrontAndPopBack) {
   List<int> list;
   list.push_back(1);
@@ -44,13 +44,13 @@ TEST(ListTest, PopFrontAndPopBack) {
   EXPECT_EQ(list.back(), 2);
   EXPECT_EQ(list.size(), 1);
 
-  // Удаляем последний оставшийся элемент
+  // РЈРґР°Р»СЏРµРј РїРѕСЃР»РµРґРЅРёР№ РѕСЃС‚Р°РІС€РёР№СЃСЏ СЌР»РµРјРµРЅС‚
   list.pop_back();
   EXPECT_TRUE(list.empty());
   EXPECT_EQ(list.size(), 0);
 }
 
-// 4. Проверка очистки списка и повторного использования
+// 4. РџСЂРѕРІРµСЂРєР° РѕС‡РёСЃС‚РєРё СЃРїРёСЃРєР° Рё РїРѕРІС‚РѕСЂРЅРѕРіРѕ РёСЃРїРѕР»СЊР·РѕРІР°РЅРёСЏ
 TEST(ListTest, ClearAndReuse) {
   List<int> list;
   list.push_back(10);
@@ -60,14 +60,14 @@ TEST(ListTest, ClearAndReuse) {
   EXPECT_TRUE(list.empty());
   EXPECT_EQ(list.size(), 0);
 
-  // Проверяем, что после clear указатели _head и _tail корректно сбросились
+  // РџСЂРѕРІРµСЂСЏРµРј, С‡С‚Рѕ РїРѕСЃР»Рµ clear СѓРєР°Р·Р°С‚РµР»Рё _head Рё _tail РєРѕСЂСЂРµРєС‚РЅРѕ СЃР±СЂРѕСЃРёР»РёСЃСЊ
   list.push_back(99);
   EXPECT_EQ(list.front(), 99);
   EXPECT_EQ(list.back(), 99);
   EXPECT_EQ(list.size(), 1);
 }
 
-// 5. Проверка исключений на пустом списке
+// 5. РџСЂРѕРІРµСЂРєР° РёСЃРєР»СЋС‡РµРЅРёР№ РЅР° РїСѓСЃС‚РѕРј СЃРїРёСЃРєРµ
 TEST(ListTest, ThrowsExceptionOnEmptyList) {
   List<int> list;
   EXPECT_THROW(list.front(), std::out_of_range);
@@ -76,7 +76,7 @@ TEST(ListTest, ThrowsExceptionOnEmptyList) {
   EXPECT_THROW(list.pop_back(), std::out_of_range);
 }
 
-// 6. Проверка глубокого копирования (конструктор копирования)
+// 6. РџСЂРѕРІРµСЂРєР° РіР»СѓР±РѕРєРѕРіРѕ РєРѕРїРёСЂРѕРІР°РЅРёСЏ (РєРѕРЅСЃС‚СЂСѓРєС‚РѕСЂ РєРѕРїРёСЂРѕРІР°РЅРёСЏ)
 TEST(ListTest, CopyConstructorDeepCopy) {
   List<int> list1;
   list1.push_back(10);
@@ -87,14 +87,14 @@ TEST(ListTest, CopyConstructorDeepCopy) {
   EXPECT_EQ(list2.front(), 10);
   EXPECT_EQ(list2.back(), 20);
 
-  // Меняем копию — оригинал не должен измениться
+  // РњРµРЅСЏРµРј РєРѕРїРёСЋ вЂ” РѕСЂРёРіРёРЅР°Р» РЅРµ РґРѕР»Р¶РµРЅ РёР·РјРµРЅРёС‚СЊСЃСЏ
   list2.front() = 500;
   list2.push_back(30);
   EXPECT_EQ(list1.front(), 10);
   EXPECT_EQ(list1.size(), 2);
 }
 
-// 7. Проверка оператора присваивания и самоприсваивания
+// 7. РџСЂРѕРІРµСЂРєР° РѕРїРµСЂР°С‚РѕСЂР° РїСЂРёСЃРІР°РёРІР°РЅРёСЏ Рё СЃР°РјРѕРїСЂРёСЃРІР°РёРІР°РЅРёСЏ
 TEST(ListTest, AssignmentOperator) {
   List<int> list1;
   list1.push_back(1);
@@ -108,7 +108,7 @@ TEST(ListTest, AssignmentOperator) {
   EXPECT_EQ(list2.front(), 1);
   EXPECT_EQ(list2.back(), 2);
 
-  // Проверка самоприсваивания (не должно упасть)
+  // РџСЂРѕРІРµСЂРєР° СЃР°РјРѕРїСЂРёСЃРІР°РёРІР°РЅРёСЏ (РЅРµ РґРѕР»Р¶РЅРѕ СѓРїР°СЃС‚СЊ)
   list2 = list2;
   EXPECT_EQ(list2.size(), 2);
   EXPECT_EQ(list2.front(), 1);

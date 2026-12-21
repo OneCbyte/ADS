@@ -1,3 +1,5 @@
+// Copyright 2026 Student
+
 #ifndef LIB_QUEUE_QUEUE_H_
 #define LIB_QUEUE_QUEUE_H_
 

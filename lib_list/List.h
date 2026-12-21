@@ -1,4 +1,6 @@
-﻿#include <cstddef>
+﻿// Copyright 2026 Student
+
+#include <cstddef>
 #include <stdexcept>
 
 template <class T>

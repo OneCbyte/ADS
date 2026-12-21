@@ -1,4 +1,6 @@
-﻿#include "List.h"
+﻿// Copyright 2026 Student
+
+#include "List.h"
 
 // Реализация узла TNode
 
