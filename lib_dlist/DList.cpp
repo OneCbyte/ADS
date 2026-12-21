@@ -1,14 +1,15 @@
-// Copyright 2026 Student
+п»ї// Copyright 2026 Student
 
+#include <string>
 #include "../lib_dlist/DList.h"
 
-// Реализация узла TNode
+// Р РµР°Р»РёР·Р°С†РёСЏ СѓР·Р»Р° TNode
 
 template <class T>
 TNode<T>::TNode(const T& value, TNode* prev_node, TNode* next_node)
     : data(value), prev(prev_node), next(next_node) {}
 
-// Реализация двусвязного списка DoublyList
+// Р РµР°Р»РёР·Р°С†РёСЏ РґРІСѓСЃРІСЏР·РЅРѕРіРѕ СЃРїРёСЃРєР° DoublyList
 
 template <class T>
 DoublyList<T>::DoublyList() : _head(nullptr), _tail(nullptr), _size(0) {}

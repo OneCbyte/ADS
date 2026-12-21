@@ -2,7 +2,6 @@
 
 #include "List.h"
 
-
 // Реализация узла TNode
 
 template <class T>
