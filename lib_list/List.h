@@ -6,7 +6,6 @@ struct TNode {
   T data;
   TNode* next;
   explicit TNode(const T& value = T(), TNode* next_node = nullptr);
-  // ПЕРЕД ЗАЧЕТОМ ДОБАВАЬ СЮДДА ИТЕРАТОР А ТО НЕ СЧИТАЕТСЯ ЗА ПОЛНУЮ РАБОТУ
 };
 
 template <class T>
