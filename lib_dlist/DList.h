@@ -9,40 +9,39 @@
 
 template <class T>
 struct TNode {
-    T data;
-    TNode* prev;
-    TNode* next;
-    explicit TNode(const T& value = T(), TNode* prev_node = nullptr,
-        TNode* next_node = nullptr);
+  T data;
+  TNode* prev;
+  TNode* next;
+  explicit TNode(const T& value = T(), TNode* prev_node = nullptr,
+                 TNode* next_node = nullptr);
 };
 
 template <class T>
 class DoublyList {
-private:
-    TNode<T>* _head;
-    TNode<T>* _tail;
-    size_t _size;
+ private:
+  TNode<T>* _head;
+  TNode<T>* _tail;
+  size_t _size;
 
-public:
-    DoublyList();
-    DoublyList(const DoublyList& other);
-    DoublyList& operator=(const DoublyList& other);
-    ~DoublyList();
+ public:
+  DoublyList();
+  DoublyList(const DoublyList& other);
+  DoublyList& operator=(const DoublyList& other);
+  ~DoublyList();
 
-    void push_front(const T& value);
-    void push_back(const T& value);
-    void pop_front();
-    void pop_back();
+  void push_front(const T& value);
+  void push_back(const T& value);
+  void pop_front();
+  void pop_back();
 
-    T& front();
-    const T& front() const;
-    T& back();
-    const T& back() const;
+  T& front();
+  const T& front() const;
+  T& back();
+  const T& back() const;
 
-    size_t size() const;
-    bool empty() const;
-    void clear();
+  size_t size() const;
+  bool empty() const;
+  void clear();
 };
-
 
 #endif  // LIB_DLIST_DLIST_H_
