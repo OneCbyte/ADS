@@ -1,5 +1,6 @@
 // Copyright 2026 Student
 
+#include <string>
 #include "List.h"
 
 // Реализация узла TNode
@@ -158,3 +159,4 @@ template class List<int>;
 template class List<double>;
 template class List<char>;
 template class List<float>;
+template class List<std::string>;
